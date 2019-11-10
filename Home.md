@@ -5,5 +5,6 @@ Welcome to the pw wiki!
 * separate logic from main.rs to lib.rs
 * Add proper doc comments for generating documentation
 * Add 'how to' documentation. 
+* Add test suite
 
 
